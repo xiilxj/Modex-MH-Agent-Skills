@@ -8,7 +8,7 @@
 
 该技能已成功全局安装在 Antigravity 系统的配置路径下，并在 Obsidian Vault 中建立了镜像备份：
 - **全局生效路径**：`C:\Users\Lenovo\.gemini\config\skills\academic-researcher\`
-- **Obsidian 镜像**：`D:\griddycode-master\vault-czx\03-资源\Modex-Skills\academic-researcher\`
+- **Obsidian 镜像**：`D:\griddycode-master\vault-czx\03-资源\Academic Agent-Skills\academic-researcher\`
 
 ### 目录文件结构
 ```
@@ -64,6 +64,6 @@ academic-researcher/
 ---
 
 ## 关联笔记
-- [[Modex_Skills_Index]]
-- [[项目理解报告_Modex智能体技能逆向分析_2026-07-14_1515_Antigravity_Gemini3.5flash]]
-- [[Walkthrough交付报告_Modex智能体技能逆向分析_2026-07-14_1515_Antigravity_Gemini3.5flash]]
+- [[Academic Agent_Skills_Index]]
+- [[项目理解报告_Academic Agent智能体技能逆向分析_2026-07-14_1515_Antigravity_Gemini3.5flash]]
+- [[Walkthrough交付报告_Academic Agent智能体技能逆向分析_2026-07-14_1515_Antigravity_Gemini3.5flash]]

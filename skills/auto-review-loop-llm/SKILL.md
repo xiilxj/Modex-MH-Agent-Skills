@@ -1,6 +1,6 @@
 ﻿---
 name: auto-review-loop-llm
-description: Autonomous research review loop using any OpenAI-compatible LLM API. Configure reviewer via MH Agent settings page or environment variables. Trigger with "auto review loop llm" or "llm review".
+description: Autonomous research review loop using any OpenAI-compatible LLM API. Configure reviewer via Research Agent settings page or environment variables. Trigger with "auto review loop llm" or "llm review".
 argument-hint: [topic-or-scope]
 allowed-tools: Bash(*), Read, Grep, Glob, Write, Edit, Agent, Skill
 ---
@@ -22,7 +22,7 @@ Autonomously iterate: review → implement fixes → re-review, until the extern
 
 This skill uses **any OpenAI-compatible API** for external review via `reviewer_client.py`.
 
-The reviewer model is configured by the user in the MH Agent settings page (reviewer API Key / Base URL / Model ID). These are injected as environment variables (`OPENAI_API_KEY`, `OPENAI_BASE_URL`, `REVIEWER_MODEL_ID`) automatically.
+The reviewer model is configured by the user in the Research Agent settings page (reviewer API Key / Base URL / Model ID). These are injected as environment variables (`OPENAI_API_KEY`, `OPENAI_BASE_URL`, `REVIEWER_MODEL_ID`) automatically.
 
 ### Supported Providers
 

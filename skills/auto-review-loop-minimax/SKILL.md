@@ -22,7 +22,7 @@ Autonomously iterate: review → implement fixes → re-review, until the extern
 
 This skill uses MiniMax (or any backend-configured reviewer model) for external review via `reviewer_client.py`.
 
-The reviewer model is configured by the user in the MH Agent settings page (reviewer API Key / Base URL / Model ID). These are injected as environment variables (`OPENAI_API_KEY`, `OPENAI_BASE_URL`, `REVIEWER_MODEL_ID`) automatically.
+The reviewer model is configured by the user in the Research Agent settings page (reviewer API Key / Base URL / Model ID). These are injected as environment variables (`OPENAI_API_KEY`, `OPENAI_BASE_URL`, `REVIEWER_MODEL_ID`) automatically.
 
 **Why MiniMax as an alternative?** MiniMax provides a separate review perspective. To use MiniMax specifically, configure the reviewer settings with Base URL `https://api.minimax.chat/v1` and Model ID `MiniMax-M2.5`.
 
